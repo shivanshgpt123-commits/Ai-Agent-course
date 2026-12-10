@@ -20,3 +20,4 @@ build/
 .cache/
 
 /Dockerfile
+multi_agent_chatbot/.chainlit/translations/
