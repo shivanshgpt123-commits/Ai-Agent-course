@@ -21,3 +21,7 @@ build/
 
 /Dockerfile
 multi_agent_chatbot/.chainlit/translations/
+
+# Temporary editor and backup files
+*.swp
+*.backup

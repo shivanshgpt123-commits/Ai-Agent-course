@@ -1,0 +1,294 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f7f8f3;
+  color: #24372d;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+
+.header {
+  height: 76px;
+  background: #173f32;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 44px;
+  height: 44px;
+  background: #e5efe3;
+  border-radius: 13px;
+  display: grid;
+  place-items: center;
+  font-size: 23px;
+}
+
+.brand h2 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.brand span {
+  font-size: 12px;
+  color: #c4d8ca;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #d8eadc;
+}
+
+.status-dot {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  background: #76d69a;
+}
+
+/* Main Chat */
+
+.chat-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 55px 24px 25px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.welcome {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.welcome-icon {
+  font-size: 43px;
+  margin-bottom: 12px;
+}
+
+.welcome h1 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 34px;
+  color: #173f32;
+  margin-bottom: 8px;
+}
+
+.welcome p {
+  color: #78857c;
+  font-size: 15px;
+}
+
+/* Messages */
+
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-bottom: 30px;
+}
+
+.message-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 85%;
+}
+
+.message-row.user {
+  align-self: flex-end;
+}
+
+.bot-avatar {
+  min-width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: #e1eddf;
+  display: grid;
+  place-items: center;
+}
+
+.message-bubble {
+  padding: 14px 17px;
+  border-radius: 16px;
+  background: white;
+  line-height: 1.6;
+  font-size: 14px;
+  box-shadow: 0 3px 12px rgba(30,60,40,0.04);
+}
+
+.user .message-bubble {
+  background: #dcebdc;
+  border-bottom-right-radius: 5px;
+}
+
+/* Suggestions */
+
+.suggestions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.suggestions p {
+  font-size: 12px;
+  color: #89948c;
+  margin-bottom: 3px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.suggestion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border: 1px solid #e6ebe3;
+  border-radius: 12px;
+  padding: 13px 16px;
+  color: #405448;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.suggestion:hover {
+  border-color: #8eae91;
+  background: #f0f5ed;
+}
+
+.suggestion span {
+  font-size: 17px;
+  color: #66856b;
+}
+
+/* Input */
+
+.input-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid #e1e7df;
+  border-radius: 17px;
+  padding: 9px 10px 9px 18px;
+  box-shadow: 0 5px 20px rgba(30,60,40,0.05);
+}
+
+.input-area:focus-within {
+  border-color: #7da486;
+}
+
+.input-area input {
+  flex: 1;
+  border: none;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+  appearance: none;
+  font-family: inherit;
+  font-size: 14px;
+  color: #24372d;
+  min-width: 0;
+  padding: 8px 0;
+}
+
+.input-area input:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+  background: transparent;
+}
+
+.input-area input::placeholder {
+  color: #a2aaa3;
+}
+
+.input-area button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 12px;
+  background: #173f32;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.input-area button:hover:not(:disabled) {
+  background: #285d48;
+}
+
+.input-area button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.disclaimer {
+  text-align: center;
+  color: #a0aaa1;
+  font-size: 11px;
+  margin-top: 14px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0 18px;
+    height: 68px;
+  }
+
+  .brand h2 {
+    font-size: 15px;
+  }
+
+  .chat-container {
+    padding: 40px 16px 20px;
+  }
+
+  .welcome h1 {
+    font-size: 27px;
+  }
+
+  .welcome p {
+    font-size: 13px;
+  }
+
+  .message-row {
+    max-width: 95%;
+  }
+}
